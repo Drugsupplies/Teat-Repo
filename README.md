@@ -1,2 +1,2 @@
-# Teat-Repo
+# Test-Repo
 Learning to code
